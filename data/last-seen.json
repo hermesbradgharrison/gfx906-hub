@@ -32,8 +32,8 @@
   "version_url": "https://github.com/joe2gaan/localaiservers/releases/tag/vnext-gfx906-rocm72-gguf-hf-repro"
  },
  "ttdxq-gfx906-vllm": {
-  "sha": "4772f7376326ada40011941cdee9c627ccb2b944",
-  "prev": "3eeb931d9c77badb102ae767c3e6dd02fa439371",
+  "sha": "25184b8bacb43c61e3ab8b1e157941304ddd6da8",
+  "prev": "4772f7376326ada40011941cdee9c627ccb2b944",
   "date": "2026-11-29",
   "pushed_at": "2026-11-29",
   "version": "rccl-gfx906-2.27.7-rocm7.2.4",
@@ -142,10 +142,10 @@
   "pushed_at": "2026-11-20"
  },
  "rayakame-llama.cpp-gfx906": {
-  "sha": "0e14dfab5d907e4290da252488f46adae50ebc5d",
-  "prev": "97d72a3dd2171813ba9b2ab3fcce3d7e6a5ddb5e",
-  "date": "2026-11-25",
-  "pushed_at": "2026-11-25",
+  "sha": "b29a39f1531cb621cec746c251bcd8d46e8509d8",
+  "prev": "0e14dfab5d907e4290da252488f46adae50ebc5d",
+  "date": "2026-11-29",
+  "pushed_at": "2026-11-29",
   "version": "gfx906-v0.7.1",
   "version_url": "https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.7.1"
  },
