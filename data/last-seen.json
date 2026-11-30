@@ -32,10 +32,10 @@
   "version_url": "https://github.com/joe2gaan/localaiservers/releases/tag/vnext-gfx906-rocm72-gguf-hf-repro"
  },
  "ttdxq-gfx906-vllm": {
-  "sha": "25184b8bacb43c61e3ab8b1e157941304ddd6da8",
-  "prev": "4772f7376326ada40011941cdee9c627ccb2b944",
-  "date": "2026-11-29",
-  "pushed_at": "2026-11-29",
+  "sha": "cc2d0525bc9de189231b2a4aa45168ac02b76019",
+  "prev": "25184b8bacb43c61e3ab8b1e157941304ddd6da8",
+  "date": "2026-11-30",
+  "pushed_at": "2026-11-30",
   "version": "rccl-gfx906-2.27.7-rocm7.2.4",
   "version_url": "https://github.com/ttdxq/gfx906-vllm/releases/tag/rccl-gfx906-2.27.7-rocm7.2.4"
  },
@@ -120,10 +120,10 @@
   "version_url": "https://github.com/Llaminar/llaminar/releases/tag/2026-09-27.1"
  },
  "sixvolts-llamacpp-gfx906-furnace": {
-  "sha": "d2b951322ec1a1f168d1f1006bc380704ee63c1b",
-  "prev": null,
-  "date": "2026-11-16",
-  "pushed_at": "2026-11-10",
+  "sha": "eae6c6411e3eef8735212467ea1b951762e9a323",
+  "prev": "d2b951322ec1a1f168d1f1006bc380704ee63c1b",
+  "date": "2026-11-30",
+  "pushed_at": "2026-11-30",
   "version": "gfx906-perf-b9607-5013b9f",
   "version_url": null
  },
@@ -149,5 +149,5 @@
   "version": "gfx906-v0.7.1",
   "version_url": "https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.7.1"
  },
- "_last_change": "2026-11-29"
+ "_last_change": "2026-11-30"
 }
