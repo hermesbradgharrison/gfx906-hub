@@ -136,10 +136,10 @@
   "version_url": null
  },
  "AlwaysLearning-dev-gfx906-llama-cpp": {
-  "sha": "36e84ddb7e5792af6994ee79e12452ba4c918e63",
-  "prev": "77941dd7acad8e9932a5e7e147befe8706e73e77",
-  "date": "2026-11-24",
-  "pushed_at": "2026-11-20"
+  "sha": "42f8dbe9eee559bd086fe7cb6e96a1f05a451f38",
+  "prev": "36e84ddb7e5792af6994ee79e12452ba4c918e63",
+  "date": "2026-12-02",
+  "pushed_at": "2026-12-02"
  },
  "rayakame-llama.cpp-gfx906": {
   "sha": "b29a39f1531cb621cec746c251bcd8d46e8509d8",
@@ -149,5 +149,5 @@
   "version": "gfx906-v0.7.1",
   "version_url": "https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.7.1"
  },
- "_last_change": "2026-11-30"
+ "_last_change": "2026-12-02"
 }
