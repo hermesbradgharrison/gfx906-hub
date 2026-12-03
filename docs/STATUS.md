@@ -3,7 +3,7 @@
 > Regenerated every 15 minutes by `gfx906-hub-check.py`; a run commits only when the table changes.
 > The README blocks are the digest of this file. Hand edits will be overwritten.
 
-_Last data change: 2026-12-02._
+_Last data change: 2026-12-03._
 
 | repo | category | role | ref | head | updated | version | compare |
 |---|---|---|---|---|---|---|---|
@@ -22,5 +22,5 @@ _Last data change: 2026-12-02._
 | Llaminar/llaminar | llaminar | Llaminar — C++ GGUF inference engine (CPU / CUDA / ROCm); explicit MI50 gfx906 support, e2e-tested recipes | `HEAD` | `61f45187` | 2026-11-24 | [2026-09-27.1](https://github.com/Llaminar/llaminar/releases/tag/2026-09-27.1) | https://github.com/Llaminar/llaminar/compare/454741b1b2228bc6874e46ade75bbf523a8385d5...61f451871b734c4a6511a8d7d60135b040a28808 |
 | sixvolts/llamacpp-gfx906-furnace | llamacpp | llama.cpp retune for gfx906 (weight repacking, DPP/ds_swizzle reductions, 4×MI50 MoE serving) — the furnace/reinstinct line | `HEAD` | `eae6c641` | 2026-11-30 | gfx906-perf-b9607-5013b9f | https://github.com/sixvolts/llamacpp-gfx906-furnace/compare/d2b951322ec1a1f168d1f1006bc380704ee63c1b...eae6c6411e3eef8735212467ea1b951762e9a323 |
 | benpeterson40/castagna-veloce | llamacpp | Castagna Veloce — llama.cpp fork tuned for single-GPU MI50, scaled to 2–8 cards (gfx906 kernels, MoE-era fusions, TP over plain PCIe) | `HEAD` | `3483d462` | 2026-10-07 | main-b11108-3483d46 | - |
-| AlwaysLearning-dev/gfx906-llama-cpp | llamacpp | llama.cpp for dual MI50 tensor split (DFlash2 speculative decoding); tracked on the dev_v2 branch (newest, in testing) | `dev_v2` | `42f8dbe9` | 2026-12-02 | - | https://github.com/AlwaysLearning-dev/gfx906-llama-cpp/compare/36e84ddb7e5792af6994ee79e12452ba4c918e63...42f8dbe9eee559bd086fe7cb6e96a1f05a451f38 |
-| rayakame/llama.cpp-gfx906 | llamacpp | llama.cpp tuned for Qwen3.8 27B on the AMD Instinct MI50 (gfx906) | `HEAD` | `b29a39f1` | 2026-11-29 | [gfx906-v0.7.1](https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.7.1) | https://github.com/rayakame/llama.cpp-gfx906/compare/0e14dfab5d907e4290da252488f46adae50ebc5d...b29a39f1531cb621cec746c251bcd8d46e8509d8 |
+| AlwaysLearning-dev/gfx906-llama-cpp | llamacpp | llama.cpp for dual MI50 tensor split (DFlash2 speculative decoding); tracked on the dev_v2 branch (newest, in testing) | `dev_v2` | `19378433` | 2026-12-02 | - | https://github.com/AlwaysLearning-dev/gfx906-llama-cpp/compare/42f8dbe9eee559bd086fe7cb6e96a1f05a451f38...19378433bbd8a90c014d691383203f304a3377f8 |
+| rayakame/llama.cpp-gfx906 | llamacpp | llama.cpp tuned for Qwen3.8 27B on the AMD Instinct MI50 (gfx906) | `HEAD` | `6f083363` | 2026-12-02 | [gfx906-v0.8.0](https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.8.0) | https://github.com/rayakame/llama.cpp-gfx906/compare/b29a39f1531cb621cec746c251bcd8d46e8509d8...6f0833633da776c0cb925c9be2d7f49ab4830eac |

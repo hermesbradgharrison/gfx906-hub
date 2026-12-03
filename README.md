@@ -26,9 +26,9 @@ tracked forks, and the standing setup notes.
 
 | repo | focus | updated | head | version |
 |---|---|---|---|---|
-| [AlwaysLearning-dev/gfx906-llama-cpp](https://github.com/AlwaysLearning-dev/gfx906-llama-cpp/tree/dev_v2) | 2× MI50 tensor-split llama.cpp — Qwen3.8-27B Q8_0 + DFlash2 drafter; dev_v2 = Q8_0 weight repack (~434 pp tok/s) | 2026-12-02 | `42f8dbe9` | — |
+| [AlwaysLearning-dev/gfx906-llama-cpp](https://github.com/AlwaysLearning-dev/gfx906-llama-cpp/tree/dev_v2) | 2× MI50 tensor-split llama.cpp — Qwen3.8-27B Q8_0 + DFlash2 drafter; dev_v2 = Q8_0 weight repack (~434 pp tok/s) | 2026-12-02 | `19378433` | — |
+| [rayakame/llama.cpp-gfx906](https://github.com/rayakame/llama.cpp-gfx906) | single-MI50 llama.cpp for Qwen3.8 27B with MTP drafting — kernels tuned for every quant that fits (Q8_0 down to IQ3) | 2026-12-02 | `6f083363` | [gfx906-v0.8.0](https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.8.0) |
 | [sixvolts/llamacpp-gfx906-furnace](https://github.com/sixvolts/llamacpp-gfx906-furnace) | retuned llama.cpp — 177B Qwen3.8-Flash-Next MoE (UD-Q4_K_XL) layer-split across 4× MI50, GCN weight repack + DPP warp reductions | 2026-11-30 | `eae6c641` | gfx906-perf-b9607-5013b9f |
-| [rayakame/llama.cpp-gfx906](https://github.com/rayakame/llama.cpp-gfx906) | single-MI50 llama.cpp for Qwen3.8 27B with MTP drafting — kernels tuned for every quant that fits (Q8_0 down to IQ3) | 2026-11-29 | `b29a39f1` | [gfx906-v0.7.1](https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.7.1) |
 | [mxxm-t/mx-llama.cpp](https://github.com/mxxm-t/mx-llama.cpp) | llama.cpp mx builds — Qwen3 / 3.5 GGUF quants (Q8 to Q4) on 16GB | 2026-11-18 | `557a6068` | b12717 |
 | [mixa3607/ML-gfx906](https://github.com/mixa3607/ML-gfx906/blob/master/llama.cpp/README.md) | the base monorepo — vllm, llama.cpp, strata (+ more) for gfx906 | 2026-10-19 | `c163a5d9` | [20261123223821](https://github.com/mixa3607/ML-gfx906/releases/tag/20261123223821) |
 | [benpeterson40/castagna-veloce](https://github.com/benpeterson40/castagna-veloce) | llama.cpp fork built for MI50 — 2–8 cards over PCIe, TP + MTP/DSpark speculative decoding (DeepSeek V4 Flash, GLM-5.3-Flash, Qwen3.8) | 2026-10-07 | `3483d462` | main-b11108-3483d46 |
@@ -73,5 +73,5 @@ power caps, clocks), original vs modified PCB, amdvbflash flashing, and UPP over
 [CHANGELOG.md](CHANGELOG.md) — every repo move, newest first.
 
 <!-- HUB-FOOTER:BEGIN -->
-_Hub status last updated: 2026-12-02 — 17 tracked, 0 unreachable._
+_Hub status last updated: 2026-12-03 — 17 tracked, 0 unreachable._
 <!-- HUB-FOOTER:END -->
