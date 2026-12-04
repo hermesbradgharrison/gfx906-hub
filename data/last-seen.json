@@ -62,7 +62,7 @@
   }
  },
  "_unreachable": [],
- "_tracked_count": 17,
+ "_tracked_count": 18,
  "ai-infos-vllm-gfx906-mobydick": {
   "sha": "e7b96a5ee3799a6f9286834bbc911375a75db64b",
   "prev": null,
@@ -149,5 +149,13 @@
   "version": "gfx906-v0.8.0",
   "version_url": "https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.8.0"
  },
- "_last_change": "2026-12-04"
+ "_last_change": "2026-12-04",
+ "bradgharrison-mi50-vllm": {
+  "sha": "c0b7a191dc1b01a4ac2792cc4934ed206e3200cd",
+  "prev": null,
+  "date": "2026-12-04",
+  "pushed_at": "2026-12-04",
+  "version": "v2.1.0",
+  "version_url": null
+ }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-12-01",
  "note": "Tracked-repo list for the MI50/gfx906 hub \u2014 MI50-specific forks ONLY (Brad 2026-11-12: all 'drop on request' upstream refs \u2014 vllm-project, ROCm/aiter \u2014 and the strata/attention-experiment repos removed; no mainline, no non-fork). Edit here (this file is the only list the nightly check reads). status: active = tracked for changes. category: one of 'categories' below (block order on the page); the 'updated' column is the repo's real last push (GitHub API), newest first within a block. focus: the at-a-glance 'right fork for me' line shown on the page (Brad-approved 2026-11-13). A repo with a `categories` list gets a row in each listed block; `block_links` maps block \u2192 the row's link (monorepos like mixa3607/ML-gfx906 use it so each block's row points at that project's subproject). `block_paths` maps block \u2192 subproject dir (monorepos get per-project 'updated'/'head' on the page). The nightly job never modifies this file. ref: HEAD or a branch/tag name.",
  "categories": [
   "vllm",
@@ -209,6 +209,17 @@
    "role": "llama.cpp tuned for Qwen3.8 27B on the AMD Instinct MI50 (gfx906)",
    "status": "active",
    "category": "llamacpp"
+  },
+  {
+   "id": "bradgharrison-mi50-vllm",
+   "focus": "disaggregated serving + W4A8/W8A8 GTPQ GS128 kernels",
+   "owner": "bradgharrison",
+   "name": "mi50-vllm",
+   "remote": "https://github.com/bradgharrison/mi50-vllm",
+   "ref": "HEAD",
+   "role": "Brad's own vLLM build for AMD MI50 (hub owner's fork)",
+   "status": "active",
+   "category": "vllm"
   }
  ]
 }
