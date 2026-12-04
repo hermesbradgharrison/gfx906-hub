@@ -12,7 +12,7 @@ tracked forks, and the standing setup notes.
 
 | repo | focus | updated | head | version |
 |---|---|---|---|---|
-| [ttdxq/gfx906-vllm](https://github.com/ttdxq/gfx906-vllm) | open kernel-source fork (GDN decode stack) + RCCL gfx906 builds | 2026-11-30 | `cc2d0525` | [rccl-gfx906-2.27.7-rocm7.2.4](https://github.com/ttdxq/gfx906-vllm/releases/tag/rccl-gfx906-2.27.7-rocm7.2.4) |
+| [ttdxq/gfx906-vllm](https://github.com/ttdxq/gfx906-vllm) | open kernel-source fork (GDN decode stack) + RCCL gfx906 builds | 2026-12-04 | `4a0907c0` | [rocm7.2.4](https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm7.2.4) |
 | [KIntegrated/vllm-gfx906-mobydick](https://github.com/KIntegrated/vllm-gfx906-mobydick) | newest vLLM base (v0.31 line) — current release gfx906/v0.31.0-final | 2026-10-26 | `3857591d` | gfx906/v0.31.0-final |
 | [0c33/mi50-vllm-lab](https://github.com/0c33/mi50-vllm-lab) | 27B on 2× MI50 — gfx906_skinny 4-bit kernels (lab / experiments) | 2026-10-26 | `eb3b1728` | — |
 | [mixa3607/ML-gfx906](https://github.com/mixa3607/ML-gfx906/blob/master/vllm-v2/README.md) | the base monorepo — vllm, llama.cpp, strata (+ more) for gfx906 | 2026-10-17 | `10d3897f` | [20261123223821](https://github.com/mixa3607/ML-gfx906/releases/tag/20261123223821) |
@@ -26,9 +26,9 @@ tracked forks, and the standing setup notes.
 
 | repo | focus | updated | head | version |
 |---|---|---|---|---|
+| [sixvolts/llamacpp-gfx906-furnace](https://github.com/sixvolts/llamacpp-gfx906-furnace) | retuned llama.cpp — 177B Qwen3.8-Flash-Next MoE (UD-Q4_K_XL) layer-split across 4× MI50, GCN weight repack + DPP warp reductions | 2026-12-04 | `ec04950b` | gfx906-perf-b9607-5013b9f |
 | [AlwaysLearning-dev/gfx906-llama-cpp](https://github.com/AlwaysLearning-dev/gfx906-llama-cpp/tree/dev_v2) | 2× MI50 tensor-split llama.cpp — Qwen3.8-27B Q8_0 + DFlash2 drafter; dev_v2 = Q8_0 weight repack (~434 pp tok/s) | 2026-12-02 | `19378433` | — |
 | [rayakame/llama.cpp-gfx906](https://github.com/rayakame/llama.cpp-gfx906) | single-MI50 llama.cpp for Qwen3.8 27B with MTP drafting — kernels tuned for every quant that fits (Q8_0 down to IQ3) | 2026-12-02 | `6f083363` | [gfx906-v0.8.0](https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.8.0) |
-| [sixvolts/llamacpp-gfx906-furnace](https://github.com/sixvolts/llamacpp-gfx906-furnace) | retuned llama.cpp — 177B Qwen3.8-Flash-Next MoE (UD-Q4_K_XL) layer-split across 4× MI50, GCN weight repack + DPP warp reductions | 2026-11-30 | `eae6c641` | gfx906-perf-b9607-5013b9f |
 | [mxxm-t/mx-llama.cpp](https://github.com/mxxm-t/mx-llama.cpp) | llama.cpp mx builds — Qwen3 / 3.5 GGUF quants (Q8 to Q4) on 16GB | 2026-11-18 | `557a6068` | b12717 |
 | [mixa3607/ML-gfx906](https://github.com/mixa3607/ML-gfx906/blob/master/llama.cpp/README.md) | the base monorepo — vllm, llama.cpp, strata (+ more) for gfx906 | 2026-10-19 | `c163a5d9` | [20261123223821](https://github.com/mixa3607/ML-gfx906/releases/tag/20261123223821) |
 | [benpeterson40/castagna-veloce](https://github.com/benpeterson40/castagna-veloce) | llama.cpp fork built for MI50 — 2–8 cards over PCIe, TP + MTP/DSpark speculative decoding (DeepSeek V4 Flash, GLM-5.3-Flash, Qwen3.8) | 2026-10-07 | `3483d462` | main-b11108-3483d46 |
@@ -73,5 +73,5 @@ power caps, clocks), original vs modified PCB, amdvbflash flashing, and UPP over
 [CHANGELOG.md](CHANGELOG.md) — every repo move, newest first.
 
 <!-- HUB-FOOTER:BEGIN -->
-_Hub status last updated: 2026-12-03 — 17 tracked, 0 unreachable._
+_Hub status last updated: 2026-12-04 — 17 tracked, 0 unreachable._
 <!-- HUB-FOOTER:END -->
