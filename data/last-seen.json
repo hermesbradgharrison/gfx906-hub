@@ -120,10 +120,10 @@
   "version_url": "https://github.com/Llaminar/llaminar/releases/tag/2026-09-27.1"
  },
  "sixvolts-llamacpp-gfx906-furnace": {
-  "sha": "ec04950b8829470cd8c30ee115775ab7affd744d",
-  "prev": "eae6c6411e3eef8735212467ea1b951762e9a323",
-  "date": "2026-12-04",
-  "pushed_at": "2026-12-04",
+  "sha": "aba60683a274722295f535c00d6bf7842cd4331c",
+  "prev": "ec04950b8829470cd8c30ee115775ab7affd744d",
+  "date": "2026-12-05",
+  "pushed_at": "2026-12-05",
   "version": "gfx906-perf-b9607-5013b9f",
   "version_url": null
  },
@@ -149,7 +149,7 @@
   "version": "gfx906-v0.8.0",
   "version_url": "https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.8.0"
  },
- "_last_change": "2026-12-04",
+ "_last_change": "2026-12-05",
  "bradgharrison-mi50-vllm": {
   "sha": "c0b7a191dc1b01a4ac2792cc4934ed206e3200cd",
   "prev": null,
