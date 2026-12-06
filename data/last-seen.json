@@ -32,12 +32,12 @@
   "version_url": "https://github.com/joe2gaan/localaiservers/releases/tag/vnext-gfx906-rocm72-gguf-hf-repro"
  },
  "ttdxq-gfx906-vllm": {
-  "sha": "4a0907c0872c197e1f47616f473dba501b76706e",
-  "prev": "cc2d0525bc9de189231b2a4aa45168ac02b76019",
-  "date": "2026-12-04",
-  "pushed_at": "2026-12-04",
-  "version": "rocm7.2.4",
-  "version_url": "https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm7.2.4"
+  "sha": "3902d6e90e496b54fae92e200b6f549d6256273a",
+  "prev": "4a0907c0872c197e1f47616f473dba501b76706e",
+  "date": "2026-12-06",
+  "pushed_at": "2026-12-06",
+  "version": "rocm10.2-beta1-wheel",
+  "version_url": "https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-beta1-wheel"
  },
  "mixa3607-ML-gfx906": {
   "sha": "38eeee914ad34bc9d89cb910778ba93efb3981df",
