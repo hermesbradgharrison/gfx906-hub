@@ -4,6 +4,7 @@
 ## 2026-12-06
 - **sixvolts/llamacpp-gfx906-furnace** `c4ffb4d2` → `9e488251` ([compare](https://github.com/sixvolts/llamacpp-gfx906-furnace/compare/c4ffb4d254de792ff164c54bb5ca4edab18a9413...9e48825174260fe90190fbfeb80db46e024bcfe9))
 - **ttdxq/gfx906-vllm** `4a0907c0` → `3902d6e9` ([compare](https://github.com/ttdxq/gfx906-vllm/compare/4a0907c0872c197e1f47616f473dba501b76706e...3902d6e90e496b54fae92e200b6f549d6256273a))
+- **KIntegrated/vllm-gfx906-mobydick** `3857591d` → `40502a1d` ([compare](https://github.com/KIntegrated/vllm-gfx906-mobydick/compare/3857591d7c0956fd694c5b63b1e4557531d693b1...40502a1d24221353420a33fd92e659544e692410))
 
 ## 2026-12-05
 - **sixvolts/llamacpp-gfx906-furnace** `ec04950b` → `aba60683` ([compare](https://github.com/sixvolts/llamacpp-gfx906-furnace/compare/ec04950b8829470cd8c30ee115775ab7affd744d...aba60683a274722295f535c00d6bf7842cd4331c))

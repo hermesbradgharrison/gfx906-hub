@@ -8,7 +8,7 @@ _Last data change: 2026-12-06._
 | repo | category | role | ref | head | updated | version | compare |
 |---|---|---|---|---|---|---|---|
 | cassettesgoboom/gfx906-fa-vllm | vllm | gfx906 flash-attention kernels for vLLM (upstream of the gfx906_fa backend) | `HEAD` | `e0eb52a3` | 2026-04-22 | - | - |
-| KIntegrated/vllm-gfx906-mobydick | vllm | gfx906 vLLM fork (mobydick) | `HEAD` | `3857591d` | 2026-10-26 | gfx906/v0.31.0-final | - |
+| KIntegrated/vllm-gfx906-mobydick | vllm | gfx906 vLLM fork (mobydick) | `HEAD` | `40502a1d` | 2026-12-06 | gfx906/v0.31.0-final | https://github.com/KIntegrated/vllm-gfx906-mobydick/compare/3857591d7c0956fd694c5b63b1e4557531d693b1...40502a1d24221353420a33fd92e659544e692410 |
 | ai-infos/vllm-gfx906-mobydick | vllm | gfx906 vLLM fork (mobydick — ai-infos branch; Radeon VII / MI50 / MI60) | `HEAD` | `e7b96a5e` | 2026-10-08 | - | - |
 | 0c33/mi50-vllm-lab | vllm | MI50 vLLM lab — 27B on 2x MI50, gfx906_skinny 4-bit kernels | `HEAD` | `eb3b1728` | 2026-10-26 | - | - |
 | ttdxq/gfx906-vllm | vllm | open .cu gfx906 vLLM fork (GDN decode stack) | `HEAD` | `3902d6e9` | 2026-12-06 | [rocm10.2-beta1-wheel](https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-beta1-wheel) | https://github.com/ttdxq/gfx906-vllm/compare/4a0907c0872c197e1f47616f473dba501b76706e...3902d6e90e496b54fae92e200b6f549d6256273a |

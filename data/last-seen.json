@@ -7,11 +7,10 @@
   "pushed_at": "2026-04-22"
  },
  "KIntegrated-vllm-gfx906-mobydick": {
-  "sha": "3857591d7c0956fd694c5b63b1e4557531d693b1",
-  "prev": null,
-  "date": "2026-11-12",
-  "count": 0,
-  "pushed_at": "2026-10-26",
+  "sha": "40502a1d24221353420a33fd92e659544e692410",
+  "prev": "3857591d7c0956fd694c5b63b1e4557531d693b1",
+  "date": "2026-12-06",
+  "pushed_at": "2026-12-06",
   "version": "gfx906/v0.31.0-final",
   "version_url": null
  },
