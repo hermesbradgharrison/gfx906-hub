@@ -119,10 +119,10 @@
   "version_url": "https://github.com/Llaminar/llaminar/releases/tag/2026-09-27.1"
  },
  "sixvolts-llamacpp-gfx906-furnace": {
-  "sha": "9e48825174260fe90190fbfeb80db46e024bcfe9",
-  "prev": "c4ffb4d254de792ff164c54bb5ca4edab18a9413",
-  "date": "2026-12-06",
-  "pushed_at": "2026-12-05",
+  "sha": "3bcd74cfe150579465472e67c59a7dc7f0e3fa90",
+  "prev": "9e48825174260fe90190fbfeb80db46e024bcfe9",
+  "date": "2026-12-10",
+  "pushed_at": "2026-12-10",
   "version": "gfx906-perf-b9607-5013b9f",
   "version_url": null
  },
