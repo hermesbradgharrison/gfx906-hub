@@ -61,7 +61,7 @@
   }
  },
  "_unreachable": [],
- "_tracked_count": 18,
+ "_tracked_count": 19,
  "ai-infos-vllm-gfx906-mobydick": {
   "sha": "e7b96a5ee3799a6f9286834bbc911375a75db64b",
   "prev": null,
@@ -156,5 +156,11 @@
   "pushed_at": "2026-12-04",
   "version": "v2.1.0",
   "version_url": null
+ },
+ "Archimedes1618-renaissance": {
+  "sha": "9a31c47d9cc7ddf1d246eb58028c5a2f2c763047",
+  "prev": null,
+  "date": "2026-12-12",
+  "pushed_at": "2026-12-12"
  }
 }

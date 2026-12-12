@@ -14,7 +14,7 @@ tracked forks, and the standing setup notes.
 |---|---|---|---|---|
 | [KIntegrated/vllm-gfx906-mobydick](https://github.com/KIntegrated/vllm-gfx906-mobydick) | newest vLLM base (v0.31 line) — current release gfx906/v0.31.0-final | 2026-12-12 | `72293803` | gfx906/v0.31.0-final |
 | [ttdxq/gfx906-vllm](https://github.com/ttdxq/gfx906-vllm) | open kernel-source fork (GDN decode stack) + RCCL gfx906 builds | 2026-12-11 | `2d34adc8` | [rocm10.2-12/11](https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/11) |
-| [bradgharrison/mi50-vllm](https://github.com/bradgharrison/mi50-vllm) | disaggregated serving + W4A8/W8A8 GTPQ GS128 kernels | 2026-12-04 | `c0b7a191` | v2.1.0 |
+| [bradgharrison/mi50-vllm](https://github.com/bradgharrison/mi50-vllm) | disaggregated serving + W4A8/W8A8 GPTQ GS128 kernels | 2026-12-04 | `c0b7a191` | v2.1.0 |
 | [0c33/mi50-vllm-lab](https://github.com/0c33/mi50-vllm-lab) | 27B on 2× MI50 — gfx906_skinny 4-bit kernels (lab / experiments) | 2026-10-26 | `eb3b1728` | — |
 | [mixa3607/ML-gfx906](https://github.com/mixa3607/ML-gfx906/blob/master/vllm-v2/README.md) | the base monorepo — vllm, llama.cpp, strata (+ more) for gfx906 | 2026-10-17 | `10d3897f` | [20261123223821](https://github.com/mixa3607/ML-gfx906/releases/tag/20261123223821) |
 | [joochung/vllm-gfx906-mobydick](https://github.com/joochung/vllm-gfx906-mobydick) | PLE CPU-offload — big MoE models on 16GB cards (v0.30 line) | 2026-10-17 | `524ac6f2` | v0.30-first-good-boot |
@@ -48,6 +48,12 @@ tracked forks, and the standing setup notes.
 |---|---|---|---|---|
 | [Llaminar/llaminar](https://github.com/Llaminar/llaminar) | standalone C++ GGUF engine with first-class MI50 (gfx906) support — Qwen 3/3.5/3.6/3.8 (dense + MoE) | 2026-11-24 | `61f45187` | [2026-09-27.1](https://github.com/Llaminar/llaminar/releases/tag/2026-09-27.1) |
 
+### diffusion
+
+| repo | focus | updated | head | version |
+|---|---|---|---|---|
+| [Archimedes1618/renaissance](https://github.com/Archimedes1618/renaissance) | diffusion models on MI50/MI60 under Windows (ZLUDA) — image, video, avatars, LoRA training; custom gfx906 kernels, 2.3–4.5× measured | 2026-12-12 | `9a31c47d` | — |
+
 <!-- HUB-STATUS:END -->
 
 ## Common info
@@ -74,5 +80,5 @@ power caps, clocks), original vs modified PCB, amdvbflash flashing, and UPP over
 [CHANGELOG.md](CHANGELOG.md) — every repo move, newest first.
 
 <!-- HUB-FOOTER:BEGIN -->
-_Hub status last updated: 2026-12-12 — 18 tracked, 0 unreachable._
+_Hub status last updated: 2026-12-12 — 19 tracked, 0 unreachable._
 <!-- HUB-FOOTER:END -->
