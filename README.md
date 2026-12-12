@@ -12,8 +12,8 @@ tracked forks, and the standing setup notes.
 
 | repo | focus | updated | head | version |
 |---|---|---|---|---|
+| [KIntegrated/vllm-gfx906-mobydick](https://github.com/KIntegrated/vllm-gfx906-mobydick) | newest vLLM base (v0.31 line) — current release gfx906/v0.31.0-final | 2026-12-12 | `72293803` | gfx906/v0.31.0-final |
 | [ttdxq/gfx906-vllm](https://github.com/ttdxq/gfx906-vllm) | open kernel-source fork (GDN decode stack) + RCCL gfx906 builds | 2026-12-11 | `2d34adc8` | [rocm10.2-12/11](https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/11) |
-| [KIntegrated/vllm-gfx906-mobydick](https://github.com/KIntegrated/vllm-gfx906-mobydick) | newest vLLM base (v0.31 line) — current release gfx906/v0.31.0-final | 2026-12-06 | `40502a1d` | gfx906/v0.31.0-final |
 | [bradgharrison/mi50-vllm](https://github.com/bradgharrison/mi50-vllm) | disaggregated serving + W4A8/W8A8 GTPQ GS128 kernels | 2026-12-04 | `c0b7a191` | v2.1.0 |
 | [0c33/mi50-vllm-lab](https://github.com/0c33/mi50-vllm-lab) | 27B on 2× MI50 — gfx906_skinny 4-bit kernels (lab / experiments) | 2026-10-26 | `eb3b1728` | — |
 | [mixa3607/ML-gfx906](https://github.com/mixa3607/ML-gfx906/blob/master/vllm-v2/README.md) | the base monorepo — vllm, llama.cpp, strata (+ more) for gfx906 | 2026-10-17 | `10d3897f` | [20261123223821](https://github.com/mixa3607/ML-gfx906/releases/tag/20261123223821) |
