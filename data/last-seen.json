@@ -148,7 +148,7 @@
   "version": "gfx906-v0.8.0",
   "version_url": "https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.8.0"
  },
- "_last_change": "2026-12-12",
+ "_last_change": "2026-12-13",
  "bradgharrison-mi50-vllm": {
   "sha": "c0b7a191dc1b01a4ac2792cc4934ed206e3200cd",
   "prev": null,
@@ -158,9 +158,9 @@
   "version_url": null
  },
  "Archimedes1618-renaissance": {
-  "sha": "9a31c47d9cc7ddf1d246eb58028c5a2f2c763047",
-  "prev": null,
-  "date": "2026-12-12",
-  "pushed_at": "2026-12-12"
+  "sha": "8c4878b356d25128516baedacd6ff2a1d17d1eb3",
+  "prev": "9a31c47d9cc7ddf1d246eb58028c5a2f2c763047",
+  "date": "2026-12-13",
+  "pushed_at": "2026-12-13"
  }
 }
