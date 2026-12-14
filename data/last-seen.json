@@ -39,12 +39,12 @@
   "version_url": "https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/11"
  },
  "mixa3607-ML-gfx906": {
-  "sha": "38eeee914ad34bc9d89cb910778ba93efb3981df",
-  "prev": "5f6913c583110a559407142f93577a1e956c9f91",
-  "date": "2026-11-28",
-  "pushed_at": "2026-11-28",
-  "version": "20261123223821",
-  "version_url": "https://github.com/mixa3607/ML-gfx906/releases/tag/20261123223821",
+  "sha": "c0f9306e25d71eb8e26dd922eb47ea4d4eab9868",
+  "prev": "38eeee914ad34bc9d89cb910778ba93efb3981df",
+  "date": "2026-12-14",
+  "pushed_at": "2026-12-13",
+  "version": "20261214011255",
+  "version_url": "https://github.com/mixa3607/ML-gfx906/releases/tag/20261214011255",
   "blocks": {
    "vllm": {
     "sha": "10d3897f2b1d723c7b50a2bb93e401e67df2e9a7",
@@ -55,8 +55,8 @@
     "date": "2026-10-19"
    },
    "strata": {
-    "sha": "44d8634c1a3e2bacc7ba7afb07b3cd8883fbeb1e",
-    "date": "2026-11-28"
+    "sha": "66a139a191bf0476900e597b89fea67b269b5ce3",
+    "date": "2026-12-13"
    }
   }
  },
@@ -148,7 +148,7 @@
   "version": "gfx906-v0.8.0",
   "version_url": "https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.8.0"
  },
- "_last_change": "2026-12-13",
+ "_last_change": "2026-12-14",
  "bradgharrison-mi50-vllm": {
   "sha": "c0b7a191dc1b01a4ac2792cc4934ed206e3200cd",
   "prev": null,
