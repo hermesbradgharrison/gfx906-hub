@@ -52,7 +52,7 @@ tracked forks, and the standing setup notes.
 
 | repo | focus | updated | head | version |
 |---|---|---|---|---|
-| [Archimedes1618/renaissance](https://github.com/Archimedes1618/renaissance) | diffusion models on MI50/MI60 under Windows (ZLUDA) — image, video, avatars, LoRA training; custom gfx906 kernels, 2.3–4.5× measured | 2026-12-16 | `436d7c6d` | — |
+| [Archimedes1618/renaissance](https://github.com/Archimedes1618/renaissance) | diffusion models on MI50/MI60 under Windows (ZLUDA) — image, video, avatars, LoRA training; custom gfx906 kernels, 2.3–4.5× measured | 2026-12-16 | `78011454` | — |
 
 <!-- HUB-STATUS:END -->
 
