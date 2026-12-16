@@ -39,12 +39,12 @@
   "version_url": "https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/11"
  },
  "mixa3607-ML-gfx906": {
-  "sha": "c0f9306e25d71eb8e26dd922eb47ea4d4eab9868",
-  "prev": "38eeee914ad34bc9d89cb910778ba93efb3981df",
-  "date": "2026-12-14",
-  "pushed_at": "2026-12-13",
-  "version": "20261214011255",
-  "version_url": "https://github.com/mixa3607/ML-gfx906/releases/tag/20261214011255",
+  "sha": "60e777c63378e0776f9e7a9e590459089d1b3338",
+  "prev": "c0f9306e25d71eb8e26dd922eb47ea4d4eab9868",
+  "date": "2026-12-16",
+  "pushed_at": "2026-12-16",
+  "version": "20261216052919",
+  "version_url": "https://github.com/mixa3607/ML-gfx906/releases/tag/20261216052919",
   "blocks": {
    "vllm": {
     "sha": "10d3897f2b1d723c7b50a2bb93e401e67df2e9a7",
@@ -111,10 +111,10 @@
   "version_url": "https://github.com/hboyd2003/Strata/releases/tag/v0.2.29%2B0.6-gfx906"
  },
  "Llaminar-llaminar": {
-  "sha": "830d17152114f5da54ff8a87585d6dab8fd45ad4",
-  "prev": "61f451871b734c4a6511a8d7d60135b040a28808",
-  "date": "2026-12-15",
-  "pushed_at": "2026-12-15",
+  "sha": "2d17f52f97fe4b560edd0f5f0390633ba8a00dad",
+  "prev": "830d17152114f5da54ff8a87585d6dab8fd45ad4",
+  "date": "2026-12-16",
+  "pushed_at": "2026-12-16",
   "version": "2026-09-27.1",
   "version_url": "https://github.com/Llaminar/llaminar/releases/tag/2026-09-27.1"
  },
@@ -148,7 +148,7 @@
   "version": "gfx906-v0.8.0",
   "version_url": "https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.8.0"
  },
- "_last_change": "2026-12-15",
+ "_last_change": "2026-12-16",
  "bradgharrison-mi50-vllm": {
   "sha": "c0b7a191dc1b01a4ac2792cc4934ed206e3200cd",
   "prev": null,
@@ -158,9 +158,9 @@
   "version_url": null
  },
  "Archimedes1618-renaissance": {
-  "sha": "8c4878b356d25128516baedacd6ff2a1d17d1eb3",
-  "prev": "9a31c47d9cc7ddf1d246eb58028c5a2f2c763047",
-  "date": "2026-12-13",
-  "pushed_at": "2026-12-13"
+  "sha": "4007c58b646c27b27a234adf088c14a3828a0314",
+  "prev": "8c4878b356d25128516baedacd6ff2a1d17d1eb3",
+  "date": "2026-12-16",
+  "pushed_at": "2026-12-16"
  }
 }
