@@ -3,7 +3,7 @@
 > Regenerated every 15 minutes by `gfx906-hub-check.py`; a run commits only when the table changes.
 > The README blocks are the digest of this file. Hand edits will be overwritten.
 
-_Last data change: 2026-12-16._
+_Last data change: 2026-12-17._
 
 | repo | category | role | ref | head | updated | version | compare |
 |---|---|---|---|---|---|---|---|
@@ -19,7 +19,7 @@ _Last data change: 2026-12-16._
 | phantomic12/ML-gfx906 | vllm | gfx906 ML builds monorepo (fork of mixa3607/ML-gfx906) — GitHub-hosted apt repo POC (dormant) | `HEAD` | `e816905b` | 2026-08-16 | [20260802001858](https://github.com/phantomic12/ML-gfx906/releases/tag/20260802001858) | - |
 | hboyd2003/Strata | strata | Strata gfx906 build — rocBLas autotune at startup, STRATA_PROMPT_ATTN_GFX906 (v0.2.12+0.4-gfx906) | `HEAD` | `0691aeca` | 2026-12-09 | [v0.2.29+0.6-gfx906](https://github.com/hboyd2003/Strata/releases/tag/v0.2.29%2B0.6-gfx906) | https://github.com/hboyd2003/Strata/compare/3053e831bee266ceed727189a53331e4a64008a9...0691aeca1e971e0e45edf598bd18b0577a5c81c1 |
 | joe2gaan/localaiservers | vllm | vNext vLLM fork (joe2gaan) — closed .so overlay, gfx906 deploy scripts, bench reports | `HEAD` | `3502012d` | 2026-07-01 | [vnext-gfx906-rocm72-gguf-hf-repro](https://github.com/joe2gaan/localaiservers/releases/tag/vnext-gfx906-rocm72-gguf-hf-repro) | - |
-| Llaminar/llaminar | llaminar | Llaminar — C++ GGUF inference engine (CPU / CUDA / ROCm); explicit MI50 gfx906 support, e2e-tested recipes | `HEAD` | `2d17f52f` | 2026-12-16 | [2026-09-27.1](https://github.com/Llaminar/llaminar/releases/tag/2026-09-27.1) | https://github.com/Llaminar/llaminar/compare/830d17152114f5da54ff8a87585d6dab8fd45ad4...2d17f52f97fe4b560edd0f5f0390633ba8a00dad |
+| Llaminar/llaminar | llaminar | Llaminar — C++ GGUF inference engine (CPU / CUDA / ROCm); explicit MI50 gfx906 support, e2e-tested recipes | `HEAD` | `5950aa51` | 2026-12-17 | [2026-12-15.1](https://github.com/Llaminar/llaminar/releases/tag/2026-12-15.1) | https://github.com/Llaminar/llaminar/compare/2d17f52f97fe4b560edd0f5f0390633ba8a00dad...5950aa51c9c24b86a35029d980a7c8cb0911f548 |
 | sixvolts/llamacpp-gfx906-furnace | llamacpp | llama.cpp retune for gfx906 (weight repacking, DPP/ds_swizzle reductions, 4×MI50 MoE serving) — the furnace/reinstinct line | `HEAD` | `59faad18` | 2026-12-15 | gfx906-perf-b9607-5013b9f | https://github.com/sixvolts/llamacpp-gfx906-furnace/compare/fed6ffa25fbfa62c4026e6deeb39a5c77aeb6f4c...59faad181052c9b0fa0375fe7333a9e056b5167f |
 | benpeterson40/castagna-veloce | llamacpp | Castagna Veloce — llama.cpp fork tuned for single-GPU MI50, scaled to 2–8 cards (gfx906 kernels, MoE-era fusions, TP over plain PCIe) | `HEAD` | `3483d462` | 2026-10-07 | main-b11108-3483d46 | - |
 | AlwaysLearning-dev/gfx906-llama-cpp | llamacpp | llama.cpp for dual MI50 tensor split (DFlash2 speculative decoding); tracked on the dev_v2 branch (newest, in testing) | `dev_v2` | `19378433` | 2026-12-02 | - | https://github.com/AlwaysLearning-dev/gfx906-llama-cpp/compare/42f8dbe9eee559bd086fe7cb6e96a1f05a451f38...19378433bbd8a90c014d691383203f304a3377f8 |
