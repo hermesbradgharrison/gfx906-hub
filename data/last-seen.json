@@ -39,12 +39,12 @@
   "version_url": "https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/11"
  },
  "mixa3607-ML-gfx906": {
-  "sha": "65a260d3989897cc1ccd5f6230105aa0719c20c6",
-  "prev": "60e777c63378e0776f9e7a9e590459089d1b3338",
+  "sha": "bf16498143084e05d4fc519a8746009535590918",
+  "prev": "65a260d3989897cc1ccd5f6230105aa0719c20c6",
   "date": "2026-12-17",
   "pushed_at": "2026-12-17",
-  "version": "20261216052919",
-  "version_url": "https://github.com/mixa3607/ML-gfx906/releases/tag/20261216052919",
+  "version": "20261217150214",
+  "version_url": "https://github.com/mixa3607/ML-gfx906/releases/tag/20261217150214",
   "blocks": {
    "vllm": {
     "sha": "10d3897f2b1d723c7b50a2bb93e401e67df2e9a7",
@@ -111,8 +111,8 @@
   "version_url": "https://github.com/hboyd2003/Strata/releases/tag/v0.2.29%2B0.6-gfx906"
  },
  "Llaminar-llaminar": {
-  "sha": "1e8783f2f36e520991549ad0b3c87a3fe36e3f0b",
-  "prev": "5950aa51c9c24b86a35029d980a7c8cb0911f548",
+  "sha": "83b9d7d8182ff7484c0950c5181b16faba3487ae",
+  "prev": "1e8783f2f36e520991549ad0b3c87a3fe36e3f0b",
   "date": "2026-12-17",
   "pushed_at": "2026-12-17",
   "version": "2026-12-15.1",

@@ -6,6 +6,8 @@
 - **mixa3607/ML-gfx906** `60e777c6` → `65a260d3` ([compare](https://github.com/mixa3607/ML-gfx906/compare/60e777c63378e0776f9e7a9e590459089d1b3338...65a260d3989897cc1ccd5f6230105aa0719c20c6))
 - **Llaminar/llaminar** `5950aa51` → `1e8783f2` ([compare](https://github.com/Llaminar/llaminar/compare/5950aa51c9c24b86a35029d980a7c8cb0911f548...1e8783f2f36e520991549ad0b3c87a3fe36e3f0b))
 - **sixvolts/llamacpp-gfx906-furnace** `59faad18` → `6546e4ab` ([compare](https://github.com/sixvolts/llamacpp-gfx906-furnace/compare/59faad181052c9b0fa0375fe7333a9e056b5167f...6546e4ab6cf7008c043344dcbae5a47a4f4be74e))
+- **mixa3607/ML-gfx906** `65a260d3` → `bf164981` ([compare](https://github.com/mixa3607/ML-gfx906/compare/65a260d3989897cc1ccd5f6230105aa0719c20c6...bf16498143084e05d4fc519a8746009535590918))
+- **Llaminar/llaminar** `1e8783f2` → `83b9d7d8` ([compare](https://github.com/Llaminar/llaminar/compare/1e8783f2f36e520991549ad0b3c87a3fe36e3f0b...83b9d7d8182ff7484c0950c5181b16faba3487ae))
 
 ## 2026-12-16
 - **mixa3607/ML-gfx906** `c0f9306e` → `60e777c6` ([compare](https://github.com/mixa3607/ML-gfx906/compare/c0f9306e25d71eb8e26dd922eb47ea4d4eab9868...60e777c63378e0776f9e7a9e590459089d1b3338))
