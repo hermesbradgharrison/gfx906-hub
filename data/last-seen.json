@@ -39,10 +39,10 @@
   "version_url": "https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/11"
  },
  "mixa3607-ML-gfx906": {
-  "sha": "60e777c63378e0776f9e7a9e590459089d1b3338",
-  "prev": "c0f9306e25d71eb8e26dd922eb47ea4d4eab9868",
-  "date": "2026-12-16",
-  "pushed_at": "2026-12-16",
+  "sha": "65a260d3989897cc1ccd5f6230105aa0719c20c6",
+  "prev": "60e777c63378e0776f9e7a9e590459089d1b3338",
+  "date": "2026-12-17",
+  "pushed_at": "2026-12-17",
   "version": "20261216052919",
   "version_url": "https://github.com/mixa3607/ML-gfx906/releases/tag/20261216052919",
   "blocks": {
@@ -111,18 +111,18 @@
   "version_url": "https://github.com/hboyd2003/Strata/releases/tag/v0.2.29%2B0.6-gfx906"
  },
  "Llaminar-llaminar": {
-  "sha": "5950aa51c9c24b86a35029d980a7c8cb0911f548",
-  "prev": "2d17f52f97fe4b560edd0f5f0390633ba8a00dad",
+  "sha": "1e8783f2f36e520991549ad0b3c87a3fe36e3f0b",
+  "prev": "5950aa51c9c24b86a35029d980a7c8cb0911f548",
   "date": "2026-12-17",
   "pushed_at": "2026-12-17",
   "version": "2026-12-15.1",
   "version_url": "https://github.com/Llaminar/llaminar/releases/tag/2026-12-15.1"
  },
  "sixvolts-llamacpp-gfx906-furnace": {
-  "sha": "59faad181052c9b0fa0375fe7333a9e056b5167f",
-  "prev": "fed6ffa25fbfa62c4026e6deeb39a5c77aeb6f4c",
-  "date": "2026-12-15",
-  "pushed_at": "2026-12-15",
+  "sha": "6546e4ab6cf7008c043344dcbae5a47a4f4be74e",
+  "prev": "59faad181052c9b0fa0375fe7333a9e056b5167f",
+  "date": "2026-12-17",
+  "pushed_at": "2026-12-17",
   "version": "gfx906-perf-b9607-5013b9f",
   "version_url": null
  },
