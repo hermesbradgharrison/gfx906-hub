@@ -7,6 +7,8 @@
 - **Llaminar/llaminar** `0e25ef75` → `6e262205` ([compare](https://github.com/Llaminar/llaminar/compare/0e25ef75cf64ed4c62f15b3d3f76501bd52790a2...6e262205d52b2be96c15bff34f5da5f55b9de217))
 - **Llaminar/llaminar** `6e262205` → `a9d4457a` ([compare](https://github.com/Llaminar/llaminar/compare/6e262205d52b2be96c15bff34f5da5f55b9de217...a9d4457a7541ea32b3ec34656ed2c72277a84f71))
 - **KIntegrated/vllm-gfx906-mobydick** `72293803` → `aeb9ae08` ([compare](https://github.com/KIntegrated/vllm-gfx906-mobydick/compare/72293803f1696858866a1170d7242a92c5e11124...aeb9ae08a9258a506512d0b27a412e38ce889368))
+- **KIntegrated/vllm-gfx906-mobydick** `aeb9ae08` → `63fd5c4e` ([compare](https://github.com/KIntegrated/vllm-gfx906-mobydick/compare/aeb9ae08a9258a506512d0b27a412e38ce889368...63fd5c4ecca28ccfce9fe38d6a82de1f0b5c8f90))
+- **Llaminar/llaminar** `a9d4457a` → `6318871e` ([compare](https://github.com/Llaminar/llaminar/compare/a9d4457a7541ea32b3ec34656ed2c72277a84f71...6318871e1a8c4dd30e660bd9da8815700580826a))
 
 ## 2026-12-18
 - **Llaminar/llaminar** `83b9d7d8` → `7fcf580c` ([compare](https://github.com/Llaminar/llaminar/compare/83b9d7d8182ff7484c0950c5181b16faba3487ae...7fcf580c7c6a0977da28c302e145516ddebb703b))
