@@ -111,9 +111,9 @@
   "version_url": "https://github.com/hboyd2003/Strata/releases/tag/v0.2.29%2B0.6-gfx906"
  },
  "Llaminar-llaminar": {
-  "sha": "c041fda55eaca3bd710c637524e98dbd0839feab",
-  "prev": "8351fa59958beb412cd5f0075fe6610c89892bb4",
-  "date": "2026-12-18",
+  "sha": "efe4979f095d8315102fcebcd1bdf7a2b4f577ac",
+  "prev": "c041fda55eaca3bd710c637524e98dbd0839feab",
+  "date": "2026-12-19",
   "pushed_at": "2026-12-18",
   "version": "2026-12-15.1",
   "version_url": "https://github.com/Llaminar/llaminar/releases/tag/2026-12-15.1"
@@ -148,7 +148,7 @@
   "version": "gfx906-v0.8.0",
   "version_url": "https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.8.0"
  },
- "_last_change": "2026-12-18",
+ "_last_change": "2026-12-19",
  "bradgharrison-mi50-vllm": {
   "sha": "c0b7a191dc1b01a4ac2792cc4934ed206e3200cd",
   "prev": null,
