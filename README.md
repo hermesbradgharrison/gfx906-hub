@@ -46,7 +46,7 @@ tracked forks, and the standing setup notes.
 
 | repo | focus | updated | head | version |
 |---|---|---|---|---|
-| [Llaminar/llaminar](https://github.com/Llaminar/llaminar) | standalone C++ GGUF engine with first-class MI50 (gfx906) support — Qwen 3/3.5/3.6/3.8 (dense + MoE) | 2026-12-18 | `efe4979f` | [2026-12-15.1](https://github.com/Llaminar/llaminar/releases/tag/2026-12-15.1) |
+| [Llaminar/llaminar](https://github.com/Llaminar/llaminar) | standalone C++ GGUF engine with first-class MI50 (gfx906) support — Qwen 3/3.5/3.6/3.8 (dense + MoE) | 2026-12-19 | `0e25ef75` | [2026-12-15.1](https://github.com/Llaminar/llaminar/releases/tag/2026-12-15.1) |
 
 ### diffusion
 
