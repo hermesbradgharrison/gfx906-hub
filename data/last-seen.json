@@ -111,8 +111,8 @@
   "version_url": "https://github.com/hboyd2003/Strata/releases/tag/v0.2.29%2B0.6-gfx906"
  },
  "Llaminar-llaminar": {
-  "sha": "6b44dfae78456c91900242dd1f7f75be973ddbf9",
-  "prev": "e1272b6d36ea95d048bd55fcc9a765c8f482af24",
+  "sha": "e9ec514d9513d56e81f8f926c3c6e9aa3da616ed",
+  "prev": "6b44dfae78456c91900242dd1f7f75be973ddbf9",
   "date": "2026-12-20",
   "pushed_at": "2026-12-20",
   "version": "2026-12-15.1",
