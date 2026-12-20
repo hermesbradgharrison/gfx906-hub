@@ -46,13 +46,13 @@ tracked forks, and the standing setup notes.
 
 | repo | focus | updated | head | version |
 |---|---|---|---|---|
-| [Llaminar/llaminar](https://github.com/Llaminar/llaminar) | standalone C++ GGUF engine with first-class MI50 (gfx906) support — Qwen 3/3.5/3.6/3.8 (dense + MoE) | 2026-12-19 | `6318871e` | [2026-12-15.1](https://github.com/Llaminar/llaminar/releases/tag/2026-12-15.1) |
+| [Llaminar/llaminar](https://github.com/Llaminar/llaminar) | standalone C++ GGUF engine with first-class MI50 (gfx906) support — Qwen 3/3.5/3.6/3.8 (dense + MoE) | 2026-12-20 | `e1272b6d` | [2026-12-15.1](https://github.com/Llaminar/llaminar/releases/tag/2026-12-15.1) |
 
 ### diffusion
 
 | repo | focus | updated | head | version |
 |---|---|---|---|---|
-| [Archimedes1618/renaissance](https://github.com/Archimedes1618/renaissance) | diffusion models on MI50/MI60 under Windows (ZLUDA) — image, video, avatars, LoRA training; custom gfx906 kernels, 2.3–4.5× measured | 2026-12-16 | `78011454` | — |
+| [Archimedes1618/renaissance](https://github.com/Archimedes1618/renaissance) | diffusion models on MI50/MI60 under Windows (ZLUDA) — image, video, avatars, LoRA training; custom gfx906 kernels, 2.3–4.5× measured | 2026-12-20 | `41077a3d` | — |
 
 <!-- HUB-STATUS:END -->
 
@@ -80,5 +80,5 @@ power caps, clocks), original vs modified PCB, amdvbflash flashing, and UPP over
 [CHANGELOG.md](CHANGELOG.md) — every repo move, newest first.
 
 <!-- HUB-FOOTER:BEGIN -->
-_Hub status last updated: 2026-12-19 — 19 tracked, 0 unreachable._
+_Hub status last updated: 2026-12-20 — 19 tracked, 0 unreachable._
 <!-- HUB-FOOTER:END -->

@@ -111,10 +111,10 @@
   "version_url": "https://github.com/hboyd2003/Strata/releases/tag/v0.2.29%2B0.6-gfx906"
  },
  "Llaminar-llaminar": {
-  "sha": "6318871e1a8c4dd30e660bd9da8815700580826a",
-  "prev": "a9d4457a7541ea32b3ec34656ed2c72277a84f71",
-  "date": "2026-12-19",
-  "pushed_at": "2026-12-19",
+  "sha": "e1272b6d36ea95d048bd55fcc9a765c8f482af24",
+  "prev": "6318871e1a8c4dd30e660bd9da8815700580826a",
+  "date": "2026-12-20",
+  "pushed_at": "2026-12-20",
   "version": "2026-12-15.1",
   "version_url": "https://github.com/Llaminar/llaminar/releases/tag/2026-12-15.1"
  },
@@ -148,7 +148,7 @@
   "version": "gfx906-v0.8.0",
   "version_url": "https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.8.0"
  },
- "_last_change": "2026-12-19",
+ "_last_change": "2026-12-20",
  "bradgharrison-mi50-vllm": {
   "sha": "c0b7a191dc1b01a4ac2792cc4934ed206e3200cd",
   "prev": null,
@@ -158,9 +158,9 @@
   "version_url": null
  },
  "Archimedes1618-renaissance": {
-  "sha": "78011454eb4d2b66af150abd26a12e4cf215b658",
-  "prev": "436d7c6dc0d13f5080f725b7bc550dd0d623a31e",
-  "date": "2026-12-16",
-  "pushed_at": "2026-12-16"
+  "sha": "41077a3d82b968fd5519d7cc8ab1763b24c9185f",
+  "prev": "78011454eb4d2b66af150abd26a12e4cf215b658",
+  "date": "2026-12-20",
+  "pushed_at": "2026-12-20"
  }
 }
