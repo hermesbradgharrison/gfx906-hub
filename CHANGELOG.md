@@ -4,6 +4,8 @@
 ## 2026-12-20
 - **Llaminar/llaminar** `6318871e` → `e1272b6d` ([compare](https://github.com/Llaminar/llaminar/compare/6318871e1a8c4dd30e660bd9da8815700580826a...e1272b6d36ea95d048bd55fcc9a765c8f482af24))
 - **Archimedes1618/renaissance** `78011454` → `41077a3d` ([compare](https://github.com/Archimedes1618/renaissance/compare/78011454eb4d2b66af150abd26a12e4cf215b658...41077a3d82b968fd5519d7cc8ab1763b24c9185f))
+- **KIntegrated/vllm-gfx906-mobydick** `63fd5c4e` → `44946634` ([compare](https://github.com/KIntegrated/vllm-gfx906-mobydick/compare/63fd5c4ecca28ccfce9fe38d6a82de1f0b5c8f90...44946634af288146578d899e5e4317d4bf29178a))
+- **Llaminar/llaminar** `e1272b6d` → `6b44dfae` ([compare](https://github.com/Llaminar/llaminar/compare/e1272b6d36ea95d048bd55fcc9a765c8f482af24...6b44dfae78456c91900242dd1f7f75be973ddbf9))
 
 ## 2026-12-19
 - **Llaminar/llaminar** `c041fda5` → `efe4979f` ([compare](https://github.com/Llaminar/llaminar/compare/c041fda55eaca3bd710c637524e98dbd0839feab...efe4979f095d8315102fcebcd1bdf7a2b4f577ac))
