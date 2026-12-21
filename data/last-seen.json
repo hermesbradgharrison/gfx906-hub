@@ -31,10 +31,10 @@
   "version_url": "https://github.com/joe2gaan/localaiservers/releases/tag/vnext-gfx906-rocm72-gguf-hf-repro"
  },
  "ttdxq-gfx906-vllm": {
-  "sha": "2d34adc8ce420b048cbcdfc8bc2de731ec45cdf0",
-  "prev": "e0c7a3a1900c1f6ad170cb17c9b1765e459154ce",
-  "date": "2026-12-12",
-  "pushed_at": "2026-12-11",
+  "sha": "da413ef611343a8a9f357350f8891c8575a7f176",
+  "prev": "2d34adc8ce420b048cbcdfc8bc2de731ec45cdf0",
+  "date": "2026-12-21",
+  "pushed_at": "2026-12-21",
   "version": "rocm10.2-12/11",
   "version_url": "https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/11"
  },
@@ -111,8 +111,8 @@
   "version_url": "https://github.com/hboyd2003/Strata/releases/tag/v0.2.29%2B0.6-gfx906"
  },
  "Llaminar-llaminar": {
-  "sha": "963e3742166305214f1702859d85da605a8e6883",
-  "prev": "f396bc5c957cd1502cf77a682f0414df0fc91ce5",
+  "sha": "10bb9eda7b8e4e87655fa9113ded41f47bf6418c",
+  "prev": "963e3742166305214f1702859d85da605a8e6883",
   "date": "2026-12-21",
   "pushed_at": "2026-12-21",
   "version": "2026-12-15.1",
