@@ -3,7 +3,7 @@
 > Regenerated every 15 minutes by `gfx906-hub-check.py`; a run commits only when the table changes.
 > The README blocks are the digest of this file. Hand edits will be overwritten.
 
-_Last data change: 2026-12-21._
+_Last data change: 2026-12-22._
 
 | repo | category | role | ref | head | updated | version | compare |
 |---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ _Last data change: 2026-12-21._
 | KIntegrated/vllm-gfx906-mobydick | vllm | gfx906 vLLM fork (mobydick) | `HEAD` | `1ae9fcc2` | 2026-12-20 | gfx906/v0.35.0-final | https://github.com/KIntegrated/vllm-gfx906-mobydick/compare/44946634af288146578d899e5e4317d4bf29178a...1ae9fcc2dbc9d159b17535c891e118c44ed2bf22 |
 | ai-infos/vllm-gfx906-mobydick | vllm | gfx906 vLLM fork (mobydick — ai-infos branch; Radeon VII / MI50 / MI60) | `HEAD` | `e7b96a5e` | 2026-10-08 | - | - |
 | 0c33/mi50-vllm-lab | vllm | MI50 vLLM lab — 27B on 2x MI50, gfx906_skinny 4-bit kernels | `HEAD` | `eb3b1728` | 2026-10-26 | - | - |
-| ttdxq/gfx906-vllm | vllm | open .cu gfx906 vLLM fork (GDN decode stack) | `HEAD` | `da413ef6` | 2026-12-21 | [rocm10.2-12/11](https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/11) | https://github.com/ttdxq/gfx906-vllm/compare/2d34adc8ce420b048cbcdfc8bc2de731ec45cdf0...da413ef611343a8a9f357350f8891c8575a7f176 |
+| ttdxq/gfx906-vllm | vllm | open .cu gfx906 vLLM fork (GDN decode stack) | `HEAD` | `4f49bd19` | 2026-12-22 | [rocm10.2-12/22](https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/22) | https://github.com/ttdxq/gfx906-vllm/compare/da413ef611343a8a9f357350f8891c8575a7f176...4f49bd19e22a82fa04ba63fd935119ffe6360c75 |
 | mixa3607/ML-gfx906 | vllm, llamacpp, strata | gfx906 ML base (upstream of the cassettesgoboom FA work) — single monorepo; row appears under each tracked project, linking to that project's subproject | `HEAD` | `bf164981` | 2026-12-17 | [20261217150214](https://github.com/mixa3607/ML-gfx906/releases/tag/20261217150214) | https://github.com/mixa3607/ML-gfx906/compare/65a260d3989897cc1ccd5f6230105aa0719c20c6...bf16498143084e05d4fc519a8746009535590918 |
 | mxxm-t/mx-llama.cpp | llamacpp | llama.cpp fork (mx build) | `HEAD` | `557a6068` | 2026-11-18 | b12717 | https://github.com/mxxm-t/mx-llama.cpp/compare/cdc81dae4f4362e0aeaeb99c90622b9de4504d53...557a6068f4c5c8fb0ba9982d2a912eeeb2dcaa08 |
 | joochung/vllm-gfx906-mobydick | vllm | gfx906 vLLM fork (IMJoo's mobydick line — PLE CPU-offload integration + QSA-FN branches) | `HEAD` | `524ac6f2` | 2026-10-17 | v0.30-first-good-boot | - |

@@ -31,12 +31,12 @@
   "version_url": "https://github.com/joe2gaan/localaiservers/releases/tag/vnext-gfx906-rocm72-gguf-hf-repro"
  },
  "ttdxq-gfx906-vllm": {
-  "sha": "da413ef611343a8a9f357350f8891c8575a7f176",
-  "prev": "2d34adc8ce420b048cbcdfc8bc2de731ec45cdf0",
-  "date": "2026-12-21",
-  "pushed_at": "2026-12-21",
-  "version": "rocm10.2-12/11",
-  "version_url": "https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/11"
+  "sha": "4f49bd19e22a82fa04ba63fd935119ffe6360c75",
+  "prev": "da413ef611343a8a9f357350f8891c8575a7f176",
+  "date": "2026-12-22",
+  "pushed_at": "2026-12-22",
+  "version": "rocm10.2-12/22",
+  "version_url": "https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/22"
  },
  "mixa3607-ML-gfx906": {
   "sha": "bf16498143084e05d4fc519a8746009535590918",
@@ -148,7 +148,7 @@
   "version": "gfx906-v0.8.0",
   "version_url": "https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.8.0"
  },
- "_last_change": "2026-12-21",
+ "_last_change": "2026-12-22",
  "bradgharrison-mi50-vllm": {
   "sha": "c0b7a191dc1b01a4ac2792cc4934ed206e3200cd",
   "prev": null,
