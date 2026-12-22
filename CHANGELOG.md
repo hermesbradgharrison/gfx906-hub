@@ -4,6 +4,8 @@
 ## 2026-12-22
 - **ttdxq/gfx906-vllm** `da413ef6` → `4f49bd19` ([compare](https://github.com/ttdxq/gfx906-vllm/compare/da413ef611343a8a9f357350f8891c8575a7f176...4f49bd19e22a82fa04ba63fd935119ffe6360c75))
 - **Llaminar/llaminar** `10bb9eda` → `ed7e349c` ([compare](https://github.com/Llaminar/llaminar/compare/10bb9eda7b8e4e87655fa9113ded41f47bf6418c...ed7e349cc9015dc9e33582a5c3dcf1d0368d8012))
+- **Llaminar/llaminar** `ed7e349c` → `884655e5` ([compare](https://github.com/Llaminar/llaminar/compare/ed7e349cc9015dc9e33582a5c3dcf1d0368d8012...884655e52af788a10022a1bf4f7a78af95da02a1))
+- **sixvolts/llamacpp-gfx906-furnace** `6546e4ab` → `db69283c` ([compare](https://github.com/sixvolts/llamacpp-gfx906-furnace/compare/6546e4ab6cf7008c043344dcbae5a47a4f4be74e...db69283c5cec228e6203213b3eba78b7f2ee4231))
 
 ## 2026-12-21
 - **Llaminar/llaminar** `e9ec514d` → `f396bc5c` ([compare](https://github.com/Llaminar/llaminar/compare/e9ec514d9513d56e81f8f926c3c6e9aa3da616ed...f396bc5c957cd1502cf77a682f0414df0fc91ce5))

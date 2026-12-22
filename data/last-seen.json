@@ -111,18 +111,18 @@
   "version_url": "https://github.com/hboyd2003/Strata/releases/tag/v0.2.29%2B0.6-gfx906"
  },
  "Llaminar-llaminar": {
-  "sha": "ed7e349cc9015dc9e33582a5c3dcf1d0368d8012",
-  "prev": "10bb9eda7b8e4e87655fa9113ded41f47bf6418c",
+  "sha": "884655e52af788a10022a1bf4f7a78af95da02a1",
+  "prev": "ed7e349cc9015dc9e33582a5c3dcf1d0368d8012",
   "date": "2026-12-22",
   "pushed_at": "2026-12-22",
   "version": "2026-12-15.1",
   "version_url": "https://github.com/Llaminar/llaminar/releases/tag/2026-12-15.1"
  },
  "sixvolts-llamacpp-gfx906-furnace": {
-  "sha": "6546e4ab6cf7008c043344dcbae5a47a4f4be74e",
-  "prev": "59faad181052c9b0fa0375fe7333a9e056b5167f",
-  "date": "2026-12-17",
-  "pushed_at": "2026-12-17",
+  "sha": "db69283c5cec228e6203213b3eba78b7f2ee4231",
+  "prev": "6546e4ab6cf7008c043344dcbae5a47a4f4be74e",
+  "date": "2026-12-22",
+  "pushed_at": "2026-12-22",
   "version": "gfx906-perf-b9607-5013b9f",
   "version_url": null
  },
