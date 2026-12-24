@@ -7,8 +7,8 @@
   "pushed_at": "2026-04-22"
  },
  "KIntegrated-vllm-gfx906-mobydick": {
-  "sha": "3152452840a048d5f839000dd0e5d456b8c3cdb5",
-  "prev": "1ae9fcc2dbc9d159b17535c891e118c44ed2bf22",
+  "sha": "ebbde323299d561d993676d73a6103fc2905d0ae",
+  "prev": "3152452840a048d5f839000dd0e5d456b8c3cdb5",
   "date": "2026-12-24",
   "pushed_at": "2026-12-24",
   "version": "gfx906/v0.36.0rc1-final",
@@ -31,12 +31,12 @@
   "version_url": "https://github.com/joe2gaan/localaiservers/releases/tag/vnext-gfx906-rocm72-gguf-hf-repro"
  },
  "ttdxq-gfx906-vllm": {
-  "sha": "4f49bd19e22a82fa04ba63fd935119ffe6360c75",
-  "prev": "da413ef611343a8a9f357350f8891c8575a7f176",
-  "date": "2026-12-22",
-  "pushed_at": "2026-12-22",
-  "version": "rocm10.2-12/22",
-  "version_url": "https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/22"
+  "sha": "a5ecdff271d73573534ee39fd4ea46ae11894ad5",
+  "prev": "4f49bd19e22a82fa04ba63fd935119ffe6360c75",
+  "date": "2026-12-24",
+  "pushed_at": "2026-12-24",
+  "version": "rocm10.2-12/24",
+  "version_url": "https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/24"
  },
  "mixa3607-ML-gfx906": {
   "sha": "bf16498143084e05d4fc519a8746009535590918",
