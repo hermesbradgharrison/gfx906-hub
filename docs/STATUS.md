@@ -3,12 +3,12 @@
 > Regenerated every 15 minutes by `gfx906-hub-check.py`; a run commits only when the table changes.
 > The README blocks are the digest of this file. Hand edits will be overwritten.
 
-_Last data change: 2026-12-23._
+_Last data change: 2026-12-24._
 
 | repo | category | role | ref | head | updated | version | compare |
 |---|---|---|---|---|---|---|---|
 | cassettesgoboom/gfx906-fa-vllm | vllm | gfx906 flash-attention kernels for vLLM (upstream of the gfx906_fa backend) | `HEAD` | `e0eb52a3` | 2026-04-22 | - | - |
-| KIntegrated/vllm-gfx906-mobydick | vllm | gfx906 vLLM fork (mobydick) | `HEAD` | `1ae9fcc2` | 2026-12-20 | gfx906/v0.35.0-final | https://github.com/KIntegrated/vllm-gfx906-mobydick/compare/44946634af288146578d899e5e4317d4bf29178a...1ae9fcc2dbc9d159b17535c891e118c44ed2bf22 |
+| KIntegrated/vllm-gfx906-mobydick | vllm | gfx906 vLLM fork (mobydick) | `HEAD` | `31524528` | 2026-12-24 | gfx906/v0.36.0rc1-final | https://github.com/KIntegrated/vllm-gfx906-mobydick/compare/1ae9fcc2dbc9d159b17535c891e118c44ed2bf22...3152452840a048d5f839000dd0e5d456b8c3cdb5 |
 | ai-infos/vllm-gfx906-mobydick | vllm | gfx906 vLLM fork (mobydick — ai-infos branch; Radeon VII / MI50 / MI60) | `HEAD` | `e7b96a5e` | 2026-10-08 | - | - |
 | 0c33/mi50-vllm-lab | vllm | MI50 vLLM lab — 27B on 2x MI50, gfx906_skinny 4-bit kernels | `HEAD` | `eb3b1728` | 2026-10-26 | - | - |
 | ttdxq/gfx906-vllm | vllm | open .cu gfx906 vLLM fork (GDN decode stack) | `HEAD` | `4f49bd19` | 2026-12-22 | [rocm10.2-12/22](https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/22) | https://github.com/ttdxq/gfx906-vllm/compare/da413ef611343a8a9f357350f8891c8575a7f176...4f49bd19e22a82fa04ba63fd935119ffe6360c75 |
