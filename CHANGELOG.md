@@ -5,6 +5,7 @@
 - **KIntegrated/vllm-gfx906-mobydick** `1ae9fcc2` → `31524528` ([compare](https://github.com/KIntegrated/vllm-gfx906-mobydick/compare/1ae9fcc2dbc9d159b17535c891e118c44ed2bf22...3152452840a048d5f839000dd0e5d456b8c3cdb5))
 - **KIntegrated/vllm-gfx906-mobydick** `31524528` → `ebbde323` ([compare](https://github.com/KIntegrated/vllm-gfx906-mobydick/compare/3152452840a048d5f839000dd0e5d456b8c3cdb5...ebbde323299d561d993676d73a6103fc2905d0ae))
 - **ttdxq/gfx906-vllm** `4f49bd19` → `a5ecdff2` ([compare](https://github.com/ttdxq/gfx906-vllm/compare/4f49bd19e22a82fa04ba63fd935119ffe6360c75...a5ecdff271d73573534ee39fd4ea46ae11894ad5))
+- **KIntegrated/vllm-gfx906-mobydick** `ebbde323` → `e156c92e` ([compare](https://github.com/KIntegrated/vllm-gfx906-mobydick/compare/ebbde323299d561d993676d73a6103fc2905d0ae...e156c92e153ee2f5e64a341279c09fc6316ba4f0))
 
 ## 2026-12-23
 - **sixvolts/llamacpp-gfx906-furnace** `db69283c` → `99927f19` ([compare](https://github.com/sixvolts/llamacpp-gfx906-furnace/compare/db69283c5cec228e6203213b3eba78b7f2ee4231...99927f19ee695bf27b9a57f316373a64edc8f819))
