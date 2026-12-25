@@ -7,9 +7,9 @@
   "pushed_at": "2026-04-22"
  },
  "KIntegrated-vllm-gfx906-mobydick": {
-  "sha": "e156c92e153ee2f5e64a341279c09fc6316ba4f0",
-  "prev": "ebbde323299d561d993676d73a6103fc2905d0ae",
-  "date": "2026-12-24",
+  "sha": "761769367d293072416f861c414fda27451d4896",
+  "prev": "e156c92e153ee2f5e64a341279c09fc6316ba4f0",
+  "date": "2026-12-25",
   "pushed_at": "2026-12-24",
   "version": "gfx906/v0.36.0rc1-final",
   "version_url": null
@@ -148,7 +148,7 @@
   "version": "gfx906-v0.8.0",
   "version_url": "https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.8.0"
  },
- "_last_change": "2026-12-24",
+ "_last_change": "2026-12-25",
  "bradgharrison-mi50-vllm": {
   "sha": "c0b7a191dc1b01a4ac2792cc4934ed206e3200cd",
   "prev": null,
