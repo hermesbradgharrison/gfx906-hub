@@ -7,10 +7,10 @@
   "pushed_at": "2026-04-22"
  },
  "KIntegrated-vllm-gfx906-mobydick": {
-  "sha": "761769367d293072416f861c414fda27451d4896",
-  "prev": "e156c92e153ee2f5e64a341279c09fc6316ba4f0",
+  "sha": "e37fba71b4a76c2a602e4a0fed4ce3e1fff04dc3",
+  "prev": "761769367d293072416f861c414fda27451d4896",
   "date": "2026-12-25",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "version": "gfx906/v0.36.0rc1-final",
   "version_url": null
  },
@@ -111,10 +111,10 @@
   "version_url": "https://github.com/hboyd2003/Strata/releases/tag/v0.2.29%2B0.6-gfx906"
  },
  "Llaminar-llaminar": {
-  "sha": "884655e52af788a10022a1bf4f7a78af95da02a1",
-  "prev": "ed7e349cc9015dc9e33582a5c3dcf1d0368d8012",
-  "date": "2026-12-22",
-  "pushed_at": "2026-12-22",
+  "sha": "eaac8def417462682591c17f3a0bb067a2021e5c",
+  "prev": "884655e52af788a10022a1bf4f7a78af95da02a1",
+  "date": "2026-12-25",
+  "pushed_at": "2026-12-25",
   "version": "2026-12-15.1",
   "version_url": "https://github.com/Llaminar/llaminar/releases/tag/2026-12-15.1"
  },
