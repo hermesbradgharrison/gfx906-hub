@@ -3,14 +3,14 @@
 > Regenerated every 15 minutes by `gfx906-hub-check.py`; a run commits only when the table changes.
 > The README blocks are the digest of this file. Hand edits will be overwritten.
 
-_Last data change: 2026-12-25._
+_Last data change: 2026-12-26._
 
 | repo | category | role | ref | head | updated | version | compare |
 |---|---|---|---|---|---|---|---|
 | cassettesgoboom/gfx906-fa-vllm | vllm | gfx906 flash-attention kernels for vLLM (upstream of the gfx906_fa backend) | `HEAD` | `e0eb52a3` | 2026-04-22 | - | - |
 | KIntegrated/vllm-gfx906-mobydick | vllm | gfx906 vLLM fork (mobydick) | `HEAD` | `e37fba71` | 2026-12-25 | gfx906/v0.36.0rc1-final | https://github.com/KIntegrated/vllm-gfx906-mobydick/compare/761769367d293072416f861c414fda27451d4896...e37fba71b4a76c2a602e4a0fed4ce3e1fff04dc3 |
 | ai-infos/vllm-gfx906-mobydick | vllm | gfx906 vLLM fork (mobydick — ai-infos branch; Radeon VII / MI50 / MI60) | `HEAD` | `e7b96a5e` | 2026-10-08 | - | - |
-| 0c33/mi50-vllm-lab | vllm | MI50 vLLM lab — 27B on 2x MI50, gfx906_skinny 4-bit kernels | `HEAD` | `eb3b1728` | 2026-10-26 | - | - |
+| 0c33/mi50-vllm-lab | vllm | MI50 vLLM lab — 27B on 2x MI50, gfx906_skinny 4-bit kernels | `HEAD` | `b7977e29` | 2026-12-26 | - | https://github.com/0c33/mi50-vllm-lab/compare/eb3b1728ec94d95e06f5014a80fda736e41a4f95...b7977e29c73ec7a4e2cf066423d1d25009208f87 |
 | ttdxq/gfx906-vllm | vllm | open .cu gfx906 vLLM fork (GDN decode stack) | `HEAD` | `a5ecdff2` | 2026-12-24 | [rocm10.2-12/24](https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/24) | https://github.com/ttdxq/gfx906-vllm/compare/4f49bd19e22a82fa04ba63fd935119ffe6360c75...a5ecdff271d73573534ee39fd4ea46ae11894ad5 |
 | mixa3607/ML-gfx906 | vllm, llamacpp, strata | gfx906 ML base (upstream of the cassettesgoboom FA work) — single monorepo; row appears under each tracked project, linking to that project's subproject | `HEAD` | `bf164981` | 2026-12-17 | [20261217150214](https://github.com/mixa3607/ML-gfx906/releases/tag/20261217150214) | https://github.com/mixa3607/ML-gfx906/compare/65a260d3989897cc1ccd5f6230105aa0719c20c6...bf16498143084e05d4fc519a8746009535590918 |
 | mxxm-t/mx-llama.cpp | llamacpp | llama.cpp fork (mx build) | `HEAD` | `557a6068` | 2026-11-18 | b12717 | https://github.com/mxxm-t/mx-llama.cpp/compare/cdc81dae4f4362e0aeaeb99c90622b9de4504d53...557a6068f4c5c8fb0ba9982d2a912eeeb2dcaa08 |

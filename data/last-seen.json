@@ -15,11 +15,10 @@
   "version_url": null
  },
  "0c33-mi50-vllm-lab": {
-  "sha": "eb3b1728ec94d95e06f5014a80fda736e41a4f95",
-  "prev": null,
-  "date": "2026-11-12",
-  "count": 0,
-  "pushed_at": "2026-10-26"
+  "sha": "b7977e29c73ec7a4e2cf066423d1d25009208f87",
+  "prev": "eb3b1728ec94d95e06f5014a80fda736e41a4f95",
+  "date": "2026-12-26",
+  "pushed_at": "2026-12-26"
  },
  "joe2gaan-localaiservers": {
   "sha": "3502012dd7fa9ddf190d2208bb3d4914116f37c5",
@@ -148,7 +147,7 @@
   "version": "gfx906-v0.8.0",
   "version_url": "https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.8.0"
  },
- "_last_change": "2026-12-25",
+ "_last_change": "2026-12-26",
  "bradgharrison-mi50-vllm": {
   "sha": "c0b7a191dc1b01a4ac2792cc4934ed206e3200cd",
   "prev": null,
