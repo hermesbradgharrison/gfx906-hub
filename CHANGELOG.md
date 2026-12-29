@@ -4,6 +4,7 @@
 ## 2026-12-29
 - **KIntegrated/vllm-gfx906-mobydick** `ef22de30` → `4ab80d5a` ([compare](https://github.com/KIntegrated/vllm-gfx906-mobydick/compare/ef22de30ae9cd58b9a7355752c77c8712c5764dd...4ab80d5a1dfcbd52216850300eca9acb450dbbc3))
 - **Llaminar/llaminar** `c238f2ca` → `c23ca520` ([compare](https://github.com/Llaminar/llaminar/compare/c238f2ca3a618e70649d56b83ca1e243e3c91fa0...c23ca520c4f0aceb2d487475805dd9edd2d10635))
+- **KIntegrated/vllm-gfx906-mobydick** `4ab80d5a` → `d30512c6` ([compare](https://github.com/KIntegrated/vllm-gfx906-mobydick/compare/4ab80d5a1dfcbd52216850300eca9acb450dbbc3...d30512c685bc0f4ecd41e21b9683ec306a39ac32))
 
 ## 2026-12-28
 - **Llaminar/llaminar** `6d023bd5` → `c238f2ca` ([compare](https://github.com/Llaminar/llaminar/compare/6d023bd522b1fec1c3eff9b7b93a61b8c5aa5adb...c238f2ca3a618e70649d56b83ca1e243e3c91fa0))
