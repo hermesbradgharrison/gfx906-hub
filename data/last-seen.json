@@ -30,12 +30,12 @@
   "version_url": "https://github.com/joe2gaan/localaiservers/releases/tag/vnext-gfx906-rocm72-gguf-hf-repro"
  },
  "ttdxq-gfx906-vllm": {
-  "sha": "a5ecdff271d73573534ee39fd4ea46ae11894ad5",
-  "prev": "4f49bd19e22a82fa04ba63fd935119ffe6360c75",
-  "date": "2026-12-24",
-  "pushed_at": "2026-12-24",
-  "version": "rocm10.2-12/24",
-  "version_url": "https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/24"
+  "sha": "97bcb094f1753794e06a05e021324c57ba178499",
+  "prev": "a5ecdff271d73573534ee39fd4ea46ae11894ad5",
+  "date": "2026-12-30",
+  "pushed_at": "2026-12-30",
+  "version": "rocm10.2-12/30",
+  "version_url": "https://github.com/ttdxq/gfx906-vllm/releases/tag/rocm10.2-12/30"
  },
  "mixa3607-ML-gfx906": {
   "sha": "bf16498143084e05d4fc519a8746009535590918",
@@ -118,8 +118,8 @@
   "version_url": "https://github.com/Llaminar/llaminar/releases/tag/2026-12-15.1"
  },
  "sixvolts-llamacpp-gfx906-furnace": {
-  "sha": "62749eb1442c2fccdee8bf9737f9ff16d57d3566",
-  "prev": "99927f19ee695bf27b9a57f316373a64edc8f819",
+  "sha": "c0429895ea68c1b32b258a0db3d6fd38291aed53",
+  "prev": "62749eb1442c2fccdee8bf9737f9ff16d57d3566",
   "date": "2026-12-30",
   "pushed_at": "2026-12-30",
   "version": "gfx906-perf-b9607-5013b9f",
