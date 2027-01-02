@@ -110,18 +110,18 @@
   "version_url": "https://github.com/hboyd2003/Strata/releases/tag/v0.2.29%2B0.6-gfx906"
  },
  "Llaminar-llaminar": {
-  "sha": "acc2c21438b84c79b2352cd1cf10f6607cf24aea",
-  "prev": "de96817e70f9001b5e3ca3a9c53b0c5ca0cb516f",
-  "date": "2027-01-01",
-  "pushed_at": "2027-01-01",
+  "sha": "e8fa8551d451d3fc46566f72533430e7b607904b",
+  "prev": "acc2c21438b84c79b2352cd1cf10f6607cf24aea",
+  "date": "2027-01-02",
+  "pushed_at": "2027-01-02",
   "version": "2026-12-15.1",
   "version_url": "https://github.com/Llaminar/llaminar/releases/tag/2026-12-15.1"
  },
  "sixvolts-llamacpp-gfx906-furnace": {
-  "sha": "16555a7dc3931f8bf1f7ae5f3df367abcd56e934",
-  "prev": "2edc77b7837ddfc8fd4ade4eb23e91909f2295a0",
-  "date": "2027-01-01",
-  "pushed_at": "2026-12-31",
+  "sha": "aff4f4f1750b4b3b50fc6bb59006b1e67b8ddacc",
+  "prev": "16555a7dc3931f8bf1f7ae5f3df367abcd56e934",
+  "date": "2027-01-02",
+  "pushed_at": "2027-01-02",
   "version": "gfx906-perf-b9607-5013b9f",
   "version_url": null
  },
@@ -147,7 +147,7 @@
   "version": "gfx906-v0.8.0",
   "version_url": "https://github.com/rayakame/llama.cpp-gfx906/releases/tag/gfx906-v0.8.0"
  },
- "_last_change": "2027-01-01",
+ "_last_change": "2027-01-02",
  "bradgharrison-mi50-vllm": {
   "sha": "c0b7a191dc1b01a4ac2792cc4934ed206e3200cd",
   "prev": null,
