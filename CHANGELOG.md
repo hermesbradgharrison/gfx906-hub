@@ -4,6 +4,7 @@
 ## 2027-01-02
 - **Llaminar/llaminar** `acc2c214` → `e8fa8551` ([compare](https://github.com/Llaminar/llaminar/compare/acc2c21438b84c79b2352cd1cf10f6607cf24aea...e8fa8551d451d3fc46566f72533430e7b607904b))
 - **sixvolts/llamacpp-gfx906-furnace** `16555a7d` → `aff4f4f1` ([compare](https://github.com/sixvolts/llamacpp-gfx906-furnace/compare/16555a7dc3931f8bf1f7ae5f3df367abcd56e934...aff4f4f1750b4b3b50fc6bb59006b1e67b8ddacc))
+- **Llaminar/llaminar** `e8fa8551` → `1dfb6f40` ([compare](https://github.com/Llaminar/llaminar/compare/e8fa8551d451d3fc46566f72533430e7b607904b...1dfb6f407c5c1a3c5e915e3fff81ba070cc82bda))
 
 ## 2027-01-01
 - **Llaminar/llaminar** `5acdd5d9` → `2f54e8aa` ([compare](https://github.com/Llaminar/llaminar/compare/5acdd5d907f6e5e5452cbdf8c375b44e9cd8f560...2f54e8aa274fefce3168f5135d493694a407b5c7))
